@@ -76,4 +76,4 @@ il funzionamento del gioco e del port in `NOTES.md`.
 ## Licenza
 
 Il codice di questo repository è sotto [licenza MIT](LICENSE). A Bug's Life e i suoi dati appartengono ai rispettivi
-titolari dei diritti; i file del gioco nella release sono pubblicati con permesso.
+titolari dei diritti.
