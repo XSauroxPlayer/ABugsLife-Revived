@@ -2,6 +2,8 @@
 
 *[Read in English](README.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 ![Il livello di addestramento a 1920x1440](docs/screenshot.png)
 
 **A Bug's Life - Megaminimondo** di Disney/Pixar (Traveller's Tales, 1998), in inglese o in italiano, su Windows 10
@@ -77,3 +79,7 @@ il funzionamento del gioco e del port in `NOTES.md`.
 
 Il codice di questo repository è sotto [licenza MIT](LICENSE). A Bug's Life e i suoi dati appartengono ai rispettivi
 titolari dei diritti.
+
+## Supporto
+
+Questo progetto è gratuito. Se ti è utile, puoi [offrirmi un caffè su Ko-fi](https://ko-fi.com/xsauroxplayer).

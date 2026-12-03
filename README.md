@@ -2,6 +2,8 @@
 
 *[Leggi in italiano](README.it.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 ![The training level at 1920x1440](docs/screenshot.png)
 
 **Disney/Pixar's A Bug's Life** (Traveller's Tales, 1998), in English or Italian, running on Windows 10 and 11.
@@ -103,3 +105,7 @@ Test windows stay on top. Environment variables read by `ddraw.dll`:
 
 The code in this repository is under the [MIT License](LICENSE). A Bug's Life and its data belong to their rights
 holders.
+
+## Support
+
+This project is free. If it is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/xsauroxplayer).

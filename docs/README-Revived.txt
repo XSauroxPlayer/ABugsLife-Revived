@@ -1,5 +1,6 @@
 A BUG'S LIFE - REVIVED
 https://github.com/XSauroxPlayer/ABugsLife-Revived
+Support / Supporto: https://ko-fi.com/xsauroxplayer
 
 Disney/Pixar's A Bug's Life (Traveller's Tales, 1998), English or Italian, for Windows 10 and 11.
 No installation and no CD needed: run BugsLife.exe and pick the language.
