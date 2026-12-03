@@ -102,4 +102,4 @@ Test windows stay on top. Environment variables read by `ddraw.dll`:
 ## License
 
 The code in this repository is under the [MIT License](LICENSE). A Bug's Life and its data belong to their rights
-holders; the game files in the release are published with permission.
+holders.
