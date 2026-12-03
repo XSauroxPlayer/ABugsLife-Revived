@@ -17,7 +17,7 @@ Settings: bugslife.ini (open it with Notepad)
   language=en          always start in English without asking (or it)
 If something goes wrong, ddraw_log.txt in this folder says what happened.
 
-A Bug's Life and its data belong to their rights holders; they are published here with permission.
+A Bug's Life and its data belong to their rights holders.
 
 ----------------------------------------------------------------------------------------------------
 
@@ -37,4 +37,4 @@ Impostazioni: bugslife.ini (aprilo con il Blocco note)
   language=it          avvia sempre in italiano senza chiedere (oppure en)
 Se qualcosa non va, ddraw_log.txt in questa cartella dice cosa è successo.
 
-A Bug's Life e i suoi dati appartengono ai rispettivi titolari dei diritti; sono pubblicati qui con permesso.
+A Bug's Life e i suoi dati appartengono ai rispettivi titolari dei diritti.
